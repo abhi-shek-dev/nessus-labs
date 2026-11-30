@@ -22,7 +22,20 @@ Build an isolated lab network and install Nessus Essentials on Parrot Security.
 4. Installed and activated Nessus Essentials on Parrot
 
 ## Evidence
-![Parrot adapters](screenshots/FILENAME.png)
-![IP addresses](screenshots/FILENAME.png)
-![Ping tests](screenshots/FILENAME.png)
-![Nessus dashboard](screenshots/FILENAME.png)
+### Parrot Network Adapters
+![Parrot adapter 1](Screenshots/parrot-network-adapters/parrot-network-adapter-1.png)
+![Parrot adapter 2](Screenshots/parrot-network-adapters/parrot-network-adapter-2.png)
+### Target Network Adapters
+![Metasploitable 2 adapter](Screenshots/targets-network-adapters/metasploitable-2-network-adapter.png)
+[Windows 7 adapter](Screenshots/targets-network-adapters/win-7-network-adapter.png)
+### IP addresses
+![Metasploitable 2 IP](Screenshots/ip-addresses/metasploitable-2-IP-address.png)
+![Parrot IP](Screenshots/ip-addresses/parrot-IP-address.png)
+![Windows 7 IP](Screenshots/ip-addresses/win-7-IP-address.png)
+### Ping tests
+![Parrot ping test](Screenshots/ping-tests/parrot-ping-test.png)
+![Metasploitable 2 ping test (failed, expected)](<Screenshots/ping-tests/metasploitable-2-ping-test(failed).png>)
+![Windows 7 ping test (failed, expected)](<Screenshots/ping-tests/win-7-ping-test(failed).png>)
+### Nessus
+![nessusd running](Screenshots/nessus-service/nessusd-running.png)
+![Nessus dashboard](Screenshots/nessus-service/nessus-dashboard.png)
