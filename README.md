@@ -10,7 +10,7 @@ Parrot Security (Nessus Essentials), Metasploitable 2, Windows 7 on a Host-Only 
 |---|---|---|
 | 0 | Setup: isolated network and Nessus | ✅ Done |
 | 1 | Host discovery and asset inventory | ✅ Done |
-| 2 | Network vulnerability scan | ⬜ |
+| 2 | Network vulnerability scan | ✅ Done |
 | 3 | Credentialed scan and patch audit | ⬜ |
 | 4 | Compliance and configuration audit | ⬜ |
 | 5 | Default credentials and cleartext services | ⬜ |
